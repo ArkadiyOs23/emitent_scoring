@@ -7,6 +7,7 @@
 
 ## Структура проекта
 
+```
 emitent_scoring/
 ├── app/
 │   └── main.py                 # Streamlit-интерфейс
@@ -36,6 +37,7 @@ emitent_scoring/
 ├── config.py                   # токены, пути, константы (не публикуется)
 ├── README.md
 └── requirements.txt
+```
 
 ## Установка
 
